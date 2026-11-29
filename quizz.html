@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="max-image-preview:large, notranslate">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="./img/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon/favicon-16x16.png">
+    <link rel="shortcut icon" href="./img/favicon/favicon.ico">
+    <link rel="manifest" href="./img/favicon/site.webmanifest">
+
+    <link rel="stylesheet" href="./css/style.css" media="all">
+    <link rel="stylesheet" href="./css/quizz.css" media="all">
+
+    <title>Quizz Decathlon</title>
+
+    <meta name="title" content="Quizz Decathlon">
+    <meta name="description" content="Découvrez et acheter l'équipement adéquat à votre situation !">
+    <meta name="keywords" content="keywords">
+    <meta name="language" content="FR">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="NIRDify">
+    <meta property="og:title" content="Quizz Decathlon">
+    <meta property="og:description" content="Découvrez et acheter l'équipement adéquat à votre situation !">
+</head>
+
+<body>
+    <div class="side-container hidden">
+        <form id="jsonForm" method="post" onSubmit="return toJson()" target=_blank>
+            <table>
+            <tr>
+                <td>Nom du site externe</td>
+                <td><input id="externalSite" type="text" value="NuitInfo"></td>
+            </tr>
+            <tr>
+                <td>Saisissez l'Id du produit</td>
+                <td><input id="productId1" type="text" value="4329681"></td>
+                <td>Quantité</td>
+                <td><input id="productQuantity1" type="text" value="1"></td>
+            </tr>
+            <tr>
+                <td>Saisissez l'Id du produit</td>
+                <td><input id="productId2" type="text" value="5494156"></td>
+                <td>Quantité</td>
+                <td><input id="productQuantity2" type="text" value="2"></td>
+            </tr>
+            </table>
+
+            <input class="submit" type="submit" value="Envoyer">
+        </form>
+
+        <iframe class="website-preview" src="#" frameborder="0"></iframe>
+    </div>
+
+    <div class="quiz-container">
+        <a class="logo" href ="https://www.decathlon.fr/" target="_blank" draggable="false">
+            <img src="https://www.nuitdelinfo.com/inscription/uploads/partenaires/467/logos/logo.jpg" alt="Logo de Decathlon" draggable="false">
+        </a>
+
+        <div>
+            <legend class="titre-quizz">Questionnaire</legend>
+        </div>
+        <br></br>
+        <form onsubmit="submitForm();">
+            <fieldset>
+                <legend>Êtes vous majeur(e) ?</legend>
+
+                <input type="radio" id="majeur-oui" class ="radio" name="majeur" value="oui" required>
+                <label>Oui</label>
+                <input type="radio" id="majeur-non" class ="radio" name="majeur" value="non" required>
+                <label>Non</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Quel sport pratiquez-vous ?</legend>
+            
+                <input type="search" id="sport" class="sport" name="sport" list="sports-list" placeholder="Rechercher un sport" autocomplete="off" required>
+            
+                <datalist id="sports-list">
+                    <option value="Aviron">
+                    <option value="Alpinisme">
+                    <option value="Apnée, freediving">
+                    <option value="Aquagym, Aquafitness, Aquabike">
+                    <option value="Arts du cirque">
+                    <option value="Athlétisme">
+                    <option value="Baby foot">
+                    <option value="Baby Gym">
+                    <option value="Badminton">
+                    <option value="Baseball">
+                    <option value="Basketball">
+                    <option value="Beach Tennis">
+                    <option value="Beach-volley">
+                    <option value="Billard">
+                    <option value="BMX">
+                    <option value="Bodyboard">
+                    <option value="Boomerangs et disques volants">
+                    <option value="Boxes">
+                    <option value="Bushcraft">
+                    <option value="Camping-Bivouac">
+                    <option value="Canoe Kayak">
+                    <option value="Canyoning">
+                    <option value="Cerf volants">
+                    <option value="Chasse">
+                    <option value="Chasse pêche sous-marine">
+                    <option value="Course d'Orientation">
+                    <option value="Danse classique">
+                    <option value="Danses">
+                    <option value="Equipements de beach volley">
+                    <option value="Equitation">
+                    <option value="Escalade">
+                    <option value="Escrime">
+                    <option value="Fitness">
+                    <option value="Fléchettes">
+                    <option value="Floorball">
+                    <option value="Football">
+                    <option value="Football américain">
+                    <option value="Football féminin">
+                    <option value="Frontenis">
+                    <option value="Futsal">
+                    <option value="Golf">
+                    <option value="Gymnastique Artistique et Rythmique">
+                    <option value="Gymnastique Éducative et Sportive">
+                    <option value="Handball">
+                    <option value="Hockey sur gazon">
+                    <option value="Hockey sur glace">
+                    <option value="Jeux de quilles et palets">
+                    <option value="Jiu-jitsu Brésilien">
+                    <option value="Jonglerie">
+                    <option value="Judo, Aikido">
+                    <option value="Karaté">
+                    <option value="Kitesurf">
+                    <option value="Longe côte">
+                    <option value="Luges">
+                    <option value="Marche">
+                    <option value="Marche athlétique">
+                    <option value="Marche nordique">
+                    <option value="Marche sportive">
+                    <option value="MMA">
+                    <option value="Mobilité Urbaine">
+                    <option value="Muay Thaï et Kick Boxing">
+                    <option value="Musculation, Cross Training">
+                    <option value="Nage en eau libre">
+                    <option value="Natation">
+                    <option value="Natation Artistique">
+                    <option value="Padel">
+                    <option value="Patinage sur glace">
+                    <option value="Patins de hockey">
+                    <option value="Pêche">
+                    <option value="Pêche au coup">
+                    <option value="Pêche de la carpe">
+                    <option value="Pêche des carnassiers">
+                    <option value="Pêche en mer">
+                    <option value="Pelote basque">
+                    <option value="Pétanque">
+                    <option value="Pickleball">
+                    <option value="Pilates, Gym Douce">
+                    <option value="Plongée sous-marine en bouteille">
+                    <option value="Powerkite">
+                    <option value="Randonnée - Trek">
+                    <option value="Roller">
+                    <option value="Rugby">
+                    <option value="Running">
+                    <option value="Skateboard, Longboard, Cruiser">
+                    <option value="Ski">
+                    <option value="Ski de fond">
+                    <option value="Ski de randonnée">
+                    <option value="Skimboard">
+                    <option value="Slacklines">
+                    <option value="Snorkeling, Randonnée palmée">
+                    <option value="Snowboard">
+                    <option value="Speedball">
+                    <option value="Sports adaptés, handisport">
+                    <option value="Sports canins">
+                    <option value="Sports d'hiver">
+                    <option value="Squash">
+                    <option value="Stand-up paddle (SUP)">
+                    <option value="Surf">
+                    <option value="Swimrun">
+                    <option value="Taekwondo">
+                    <option value="Tennis">
+                    <option value="Tennis de table">
+                    <option value="Teqball">
+                    <option value="Tir à l'arc">
+                    <option value="Tir sportif">
+                    <option value="Trail">
+                    <option value="Triathlon">
+                    <option value="Trottinette">
+                    <option value="Univers du trampoline">
+                    <option value="Vélo Cyclisme">
+                    <option value="Vélo Enfant">
+                    <option value="Vélo Intermodal - Vélo Pliant">
+                    <option value="Vélo route">
+                    <option value="Vélo tout chemin - VTC">
+                    <option value="Vélo tout terrain - VTT">
+                    <option value="Voile, Bateau">
+                    <option value="Volley-ball">
+                    <option value="Wakeboard, ski nautique, bouées tractées">
+                    <option value="Water polo">
+                    <option value="Windsurf">
+                    <option value="Wing Foil">
+                    <option value="Yoga">
+                    <option value="Autre sport">
+                </datalist>
+            </fieldset>
+
+            <fieldset>
+                <legend>Quel est votre niveau dans le sport choisi ?</legend>
+                
+                <div>
+                    <input type="radio" id="niveau-expert" class ="radio" name="niveau" value="expert">
+                    <label>Expert</label>
+
+                    <input type="radio" id="niveau-inter" class ="radio" name="niveau" value="inter">
+                    <label>Intérmédiant</label>
+
+                    <input type="radio" id="niveau-amateur" class ="radio" name="niveau" value="amateur">
+                    <label>Débutant</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Quelle est votre pointure de chaussure ?</legend>
+
+                <input type="number" min="30" max="50" step="0.5" id="taille-chaussure" name="taille-chaussure" placeholder="Insérer votre poiture" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Quelle est la taille de vos vêtements ?</legend>
+
+                <input type="search" id="taille-vetements" name="taille-vetements" list="tailles-list" placeholder="Insérer votre taille" autocomplete="off" required>
+
+                <datalist id="tailles-list">
+                    <option value="XXS">
+                    <option value="XS">
+                    <option value="S">
+                    <option value="M">
+                    <option value="L">
+                    <option value="XL">
+                    <option value="XXL">
+                    <option value="XXXL">
+                </datalist>
+            </fieldset>
+
+            <fieldset>
+                <legend>Votre budget</legend>
+
+                <input type="search" id="Budget" name="Votre budget" list="budget-list" placeholder="Insérer votre budget" autocomplete="off" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Combien de fois par mois pratiquez-vous ?</legend>
+                
+                <input type="number" name="fois-par-mois" min="0" max="100" placeholder="Ex : 8" autocomplete="off">
+            </fieldset>
+
+            <fieldset>
+                <legend>Où pratiquez-vous votre sport ?</legend>
+
+                <input type="checkbox" id="interieur" name="interieur_exterieur" value="interieur">
+                <label for="interieur">Intérieur</label>
+                <input type="checkbox" id="exterieur" name="interieur_exterieur" value="exterieur">
+                <label for="exterieur">Extérieur</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Avez-vous des blessures ou restrictions ?</legend>
+
+                <input type="radio" id="blessure-oui" name="blessure" value="oui">
+                <label for="blessure-oui">Oui</label>
+                <input type="radio" id="blessure-non" name="blessure" value="non">
+                <label for="blessure-non">Non</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Quand préférez-vous vous entraîner ?</legend>
+
+                <select name="moment-entrainement">
+                    <option value="aucune">Pas de préférence</option>
+                    <option value="matin">Matin</option>
+                    <option value="apres-midi">Après-midi</option>
+                    <option value="soir">Soir</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Niveau de recommandation</legend>
+
+                <input type="range" min="1" max="5" step="1" value="1" class="Barre">
+            </fieldset>
+            <div class="deplace">
+            <input type="submit" class="submit" value="Soumettre">
+            </div>
+        </form>
+    </div>
+
+    <script src="./scripts/quizz.js"></script>
+    <script src="./scripts/external-backet.js"></script>
+</body>
+
+</html>

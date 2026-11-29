@@ -1,0 +1,105 @@
+body {
+    position: relative;
+    background-color: rgb(200, 200, 200);
+    box-sizing: border-box;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;    
+    justify-content: flex-start; 
+    padding-top: 20px; 
+    padding-bottom: 20px;
+}
+
+body > *{
+    position: relative;
+    z-index: 1;
+}
+
+.quiz-container{
+    position: relative;
+    margin-left: 35px;
+    width: min(760px, 90vw);
+    z-index: 2;
+    max-width: 100%;
+    max-height: calc(100vh - 120px);
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 12px 0;
+}
+
+@media (max-width: 720px){
+    .quiz-container{
+        margin: 20px;
+        width: auto;
+    }
+}
+
+@media (max-height: 720px){
+    body{ align-items: flex-start; }
+    .quiz-container{ margin-top: 28px; }
+}
+
+body::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("https://contents.mediadecathlon.com/s946046/k$b253726e783d9a2f89f076e9f108063d/1920x0/2497pt1558/4993xcr1536/athletisme.jpg?format=auto");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    -webkit-filter: blur(8px);
+    transform: scale(1.04);
+    will-change: filter;
+    pointer-events: none;
+    z-index: 0;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo {
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+}
+img {
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+}
+
+.radio{
+    cursor: pointer;
+}
+fieldset {
+    margin-inline: 35px;
+    margin-bottom: 20px;
+    max-width: 600px;
+    color : rgb(0, 0, 0);
+    box-sizing: border-box;
+    background-color: rgb(255, 255, 255);
+    border: 0;
+    border-radius: 15px;
+}
+
+.soumettre {
+    cursor: pointer;
+    width: 200px;
+    height: 35px;
+    margin-inline: 35px;
+    max-width: max-content;
+    padding: 5px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+}
+
+.number {
+    max-width: fit-content;
+}

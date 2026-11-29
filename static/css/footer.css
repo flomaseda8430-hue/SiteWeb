@@ -1,0 +1,141 @@
+.footer {
+    width: 100dvw;
+    height: min-content;
+    padding: 20px;
+    position: relative;
+    box-sizing: border-box;
+    background-color: var(--primary-color);
+}
+
+.footer-categories {
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-category {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 0px;
+}
+
+.footer-category-header {
+    margin-block: 10px;
+}
+
+.footer-category *:not(.footer-category-header) {
+    width: fit-content;
+    margin-left: 20px;
+}
+
+.footer-category .message {
+    margin-left: 0;
+    text-align: justify;
+}
+
+.footer-image {
+    width: 30px;
+    height: auto;
+    position: absolute;
+    right: 10px;
+    bottom: 0;
+}
+
+
+/* Media queries */
+
+@media screen and (max-width: 800px) {
+    .menus {
+        width: 0;
+        height: 0;
+        padding: 0;
+        background-color: transparent;
+        box-shadow: none;
+    }
+
+    .menus:has(.navbar.active) .main-container {
+        pointer-events: none;
+    }
+
+    .navbar {
+        width: 100vw;
+        height: 100dvh;
+        padding: 0;
+        padding-bottom: 50px;
+        margin: 0;
+        display: block;
+        position: fixed;
+        background-color: var(--darker-secondary-color);
+        box-shadow: none;
+        overflow: hidden;
+        opacity: 0%;
+        z-index: 5;
+    }
+
+    .navbar:not(.active):not(.inactive) {
+        display: none;
+    }
+
+    .navbar.active {
+        animation: menu-phone-appear-animation 1s forwards;
+        -o-animation: menu-phone-appear-animation 1s forwards;
+        -moz-animation: menu-phone-appear-animation 1s forwards;
+        -webkit-animation: menu-phone-appear-animation 1s forwards;
+        pointer-events: all;
+    }
+
+    .navbar.inactive {
+        animation: menu-phone-disappear-animation 1s forwards;
+        -o-animation: menu-phone-disappear-animation 1s forwards;
+        -moz-animation: menu-phone-disappear-animation 1s forwards;
+        -webkit-animation: menu-phone-disappear-animation 1s forwards;
+        pointer-events: none;
+    }
+
+    .menu-image {
+        display: none;
+    }
+
+    .navbar a {
+        max-width: fit-content;
+        padding: 10px;
+        margin-left: 50px;
+        display: block;
+        font-size: 20px;
+        float: none;
+    }
+
+    .navbar a::before {
+        content: "↳ ";
+    }
+
+    .navbar a:first-child {
+        margin-top: 75px;
+    }
+
+    .navbar a:hover {
+        border-radius: none;
+        background-color: transparent;
+    }
+
+    .hamburger {
+        display: inline-block;
+    }
+
+    h1.title {
+        padding-top: 20px;
+        margin-top: 0;
+    }
+
+    .footer-categories {
+        flex-direction: column;
+    }
+
+    .footer-category-header {
+        margin-top: 10px;
+        margin-bottom: 5px;
+    }
+
+    .copyright {
+        margin-bottom: 75px;
+    }
+}

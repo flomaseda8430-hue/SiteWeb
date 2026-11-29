@@ -1,0 +1,118 @@
+body {
+    
+    width: 100dvw;
+    display: flex;
+    gap: 25px;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("https://contents.mediadecathlon.com/s946046/k$b253726e783d9a2f89f076e9f108063d/1920x0/2497pt1558/4993xcr1536/athletisme.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: -650px 0;
+    background-size: cover;
+    filter: blur(8px);
+    -webkit-filter: blur(8px);
+      z-index: -1;
+}
+
+
+.logo {
+    margin: 25px;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+    border-radius: 25px;
+}
+
+.side-container,
+.quiz-container {
+
+    flex: 1;
+}
+
+.quiz-container {
+    height: max-content;
+    padding-bottom: 25px;
+    background-color: #ffffff36;
+}
+
+.titre-quizz {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 2em;
+    font-weight: 900;
+}
+
+fieldset {
+    padding-left: 35%;
+    margin-bottom: 15px;
+    border: 0;
+}
+
+input[type="search"],
+input[type="text"],
+input[type="number"],
+.submit {
+    width: 25dvw;
+    padding: 10px;
+    color: var(--text-color);
+    background-color: var(--darker-primary-color);
+    border: 0;
+    border-radius: 10px;
+    -moz-appearance: textfield;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    margin: 0;
+    -webkit-appearance: none;
+}
+
+input, select, textarea {
+    
+    cursor:pointer;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.form {
+    margin-top: 5dvw;
+    margin-left: 2.5dvw;
+}
+
+.form table tr td input[type="text"] {
+    width: 15dvw;
+}
+
+.hidden {
+    display: none;
+}
+
+.deplace{
+    padding-left: 35%;
+}
+
+#jsonForm {
+    margin: 25px;
+}
+
+.submit {
+    margin-bottom: 50px;
+}
+
+.website-preview {
+    width: 95dvw;
+    height: 65dvh;
+    display: block;
+    margin: 0 auto;
+}

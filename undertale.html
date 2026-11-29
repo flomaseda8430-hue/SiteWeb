@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="max-image-preview:large, notranslate">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="./img/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon/favicon-16x16.png">
+    <link rel="shortcut icon" href="./img/favicon/favicon.ico">
+    <link rel="manifest" href="./img/favicon/site.webmanifest">
+
+    <link rel="stylesheet" href="./css/undertale.css" media="all">
+
+    <title>Linuxtale</title>
+
+    <meta name="title" content="Linuxtale">
+    <meta name="description" content="Mini jeu très simple reprenant le concept et le design du célèbre jeu d'Undertale de Toby Fox !">
+    <meta name="keywords" content="keywords">
+    <meta name="language" content="FR">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="NIRDify">
+    <meta property="og:title" content="Linuxtale">
+    <meta property="og:description" content="Mini jeu très simple reprenant le concept et le design du célèbre jeu d'Undertale de Toby Fox !">
+</head>
+
+<body>
+    <img class="opponnent" src="./img/windows.png" alt="Pixel de Windows" draggable="false">
+
+    <div class="dialog-box">
+        <p class="text">* . . .</p>
+        <p class="choice hidden"><span onclick="yes()" class="yes">* Oui</span><span onclick="no()" class="no">* Non</span></p>
+    </div>
+
+    <div class="stats">
+        <span class="level">LV 1</span>
+        <span class="hp">Réputation 2</span>
+        <span class="hp-box"></span>
+        <span class="hp-box-background"></span>
+        <span>10 / 100</span>
+    </div>
+
+    <div class="buttons">
+        <img class="fight" src="./img/buttons/fight-button.png" alt="Bouton attaquer" onmouseover="this.src = './img/buttons/fight-button-pressed.png'" onmouseleave="this.src = './img/buttons/fight-button.png'" draggable="false">
+        <img class="act" src="./img/buttons/act-button.png" alt="Bouton agir" onmouseover="this.src = './img/buttons/act-button-pressed.png'" onmouseleave="this.src = './img/buttons/act-button.png'" draggable="false">
+        <img class="item" src="./img/buttons/item-button.png" alt="Bouton objets" onmouseover="this.src = './img/buttons/item-button-pressed.png'" onmouseleave="this.src = './img/buttons/item-button.png'" draggable="false">
+        <img class="mercy" src="./img/buttons/mercy-button.png" alt="Bouton compassion" onmouseover="this.src = './img/buttons/mercy-button-pressed.png'" onmouseleave="this.src = './img/buttons/mercy-button.png'" draggable="false">
+    </div>
+
+    <script language="javascript" type="text/javascript" src="./scripts/undertale.js"></script>
+</body>
+
+</html>

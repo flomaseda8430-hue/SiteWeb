@@ -1,0 +1,90 @@
+.hero {
+	height: 100dvh;
+	background-color: var(--primary-color);
+}
+
+/* .border {
+	height: 400px;
+	margin-bottom: 250px;
+	display: block;
+	position: relative;
+	background-color: #0c283b;
+	clip-path: polygon(0 0, 100% 0, 100% 85%, 90% 100%, 80% 85%, 70% 100%, 60% 85%, 50% 100%, 40% 85%, 30% 100%, 20% 85%, 10% 100%, 0 85%);
+} */
+
+.title {
+	font-weight: 800;
+    padding-top: 75px;
+    margin-top: 0;
+    font-size: 5em;
+    text-align: center;
+}
+
+.subtitle {
+	margin: 0;
+	margin-top: 100px;
+	font-size: 3em;
+	text-align: center;
+}
+
+.text {
+	margin-top: 0;
+    margin-bottom: 50px;
+    margin-inline: 75px;
+    text-align: justify;
+    text-align-last: center;
+}
+
+.text::first-letter {
+	font-size: 1.5em;
+}
+
+.chatbot-icon{
+	cursor:pointer;
+}
+
+.icon,
+.bird {
+	
+	user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+.icon {
+	width: 500px;
+	padding-top: 85px;
+	margin: auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	z-index: 5;
+
+    animation: bird-animation 5s infinite ease-in-out;
+    -o-animation: bird-animation 5s infinite ease-in-out;
+    -moz-animation: bird-animation 5s infinite ease-in-out;
+    -webkit-animation: bird-animation 5s infinite ease-in-out;
+}
+
+
+@keyframes bird-animation {
+	0% {
+		rotate: 8deg;
+	}
+
+	50% {
+		rotate: -8deg;
+	}
+
+	100% {
+		rotate: 8deg;
+	}
+}
+
+@media screen and (max-width: 1400px) {
+    .icon {
+		width: 300px;
+		padding-top: 35px;
+	}
+}

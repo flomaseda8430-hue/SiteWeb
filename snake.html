@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="max-image-preview:large, notranslate">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="./img/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon/favicon-16x16.png">
+    <link rel="shortcut icon" href="./img/favicon/favicon.ico">
+    <link rel="manifest" href="./img/favicon/site.webmanifest">
+
+    <link rel="stylesheet" href="./css/style.css" media="all">
+    <link rel="stylesheet" href="./css/background.css" media="all">
+    <link rel="stylesheet" href="./css/snake.css" media="all">
+    <link rel="stylesheet" href="./css/game.css" media="all">
+
+    <title>Bird Snake</title>
+
+    <meta name="title" content="Bird Snake">
+    <meta name="description" content="Un petit jeu de snake caché dans le site...">
+    <meta name="keywords" content="keywords">
+    <meta name="language" content="FR">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="NIRDify">
+    <meta property="og:title" content="Bird Snake">
+    <meta property="og:description" content="Un petit jeu de snake caché dans le site...">
+</head>
+
+<body>
+        <img class="background cloud first-cloud" src="./img/background/cloud1.svg" alt="Nuage qui passe dans le fond" draggable="false">
+        <img class="background cloud third-cloud" src="./img/background/cloud3.svg" alt="Nuage qui passe dans le fond" draggable="false">
+        <img class="background cloud second-cloud" src="./img/background/cloud2.svg" alt="Nuage qui passe dans le fond" draggable="false">
+        <img class="background cloud fourth-cloud" src="./img/background/cloud4.svg" alt="Nuage qui passe dans le fond" draggable="false">
+        <img class="background cloud fifth-cloud" src="./img/background/cloud5.svg" alt="Nuage qui passe dans le fond" draggable="false">
+        <img class="background hills first-hills" src="./img/background/hills1.svg" alt="Montages dans le fond" draggable="false">
+        <img class="background hills second-hills" src="./img/background/hills2.svg" alt="Montages dans le fond" draggable="false">
+
+    <div id="gameScreen">
+        <div class="game-header">
+            <h1 class="neon">🐦 SNAKE BIRD</h1>
+            <div class="stats">
+                <span class="score">SCORE : <span id="score">0</span></span>
+                <span class="high">RECORD : <span id="high">0</span></span>
+                <a href="Accueil.html" class="btn" style="max-width: 300px; margin: 20px auto 0;">🪺 Retour au nid</a>
+            </div>
+        </div>
+        <canvas id="canvas"></canvas>
+        <div id="gameOver" class="hidden">
+            <h2 class="neon-red">GAME OVER</h2>
+            <p>SCORE : <span id="final">0</span></p>
+            <button id="restart" class="btn">REJOUER</button>
+        </div>
+    </div>
+
+    <script src="./scripts/snake.js" defer></script>
+</body>
+
+</html>

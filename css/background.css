@@ -1,0 +1,70 @@
+.background {
+	position: absolute;
+	opacity: 50%;
+    pointer-events: none;
+}
+
+.cloud {
+	width: 150px;
+	margin-top: 50px;
+	margin-left: -10dvw;
+	display: block;
+	right: auto;
+
+    animation: cloud-animation 5s infinite linear;
+    -o-animation: cloud-animation 5s infinite linear;
+    -moz-animation: cloud-animation 5s infinite linear;
+    -webkit-animation: cloud-animation 5s infinite linear;
+}
+
+.first-cloud {
+	margin-top: 50px;
+	animation-delay: 0s;
+}
+
+.second-cloud {
+	margin-top: 35px;
+	animation-delay: 1.8s;
+}
+
+.third-cloud {
+	margin-top: 55px;
+	animation-delay: 2.3s;
+}
+
+.fourth-cloud {
+	margin-top: 60px;
+	animation-delay: 3.8s;
+}
+
+.fifth-cloud {
+	margin-top: 40px;
+	animation-delay: 4.4s;
+}
+
+.hills {
+	mix-blend-mode: soft-light;
+	bottom: 0;
+	z-index: 5;
+}
+
+.first-hills {
+	translate: 25dvw;
+}
+
+.second-hills {
+	translate: -15dvw;
+}
+
+
+/* Animation */
+
+@keyframes cloud-animation {
+	0% {
+		margin-left: -10dvw;
+	}
+
+	100% {
+		margin-left: 110dvw;
+	}
+}

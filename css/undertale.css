@@ -1,0 +1,99 @@
+body {
+    display: flex;
+    justify-content: center;
+    color: white;
+    background-color: black;
+    font-size: 2em;
+    font-family: "determination", sans-serif;
+    background-image: url("../img/background.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    image-rendering: pixelated;
+}
+
+button {
+    background-color: transparent;
+    border: 0;
+}
+
+.choice {
+    text-align: center;
+}
+
+.yes,
+.no {
+    margin-inline: 150px;
+}
+
+.opponnent {
+    width: 450px;
+    height: auto;
+    margin: 0 auto;
+    margin-top: 125px;
+    display: block;
+}
+
+.dialog-box {
+    width: 75dvw;
+    height: 15dvh;
+    position: absolute;
+    margin: 0 auto;
+    border: white 5px solid;
+    background-color: black;
+    bottom: 200px;
+}
+
+.text {
+    margin-left: 15px;
+}
+
+.stats {
+    position: absolute;
+    bottom: 150px;
+}
+
+.buttons {
+    display: flex;
+    position: absolute;
+    bottom: 75px;
+    scale: 2;
+}
+
+.buttons img {
+    margin-inline: 40px;
+}
+
+.level {
+    margin-left: -200px;
+}
+
+.hp {
+    margin-left: 200px;
+}
+
+.hp-box,
+.hp-box-background {
+    width: 10px;
+    height: 30px;
+    display: inline-block;
+    background-color: #fbff29;
+    margin-bottom: -5px;
+}
+
+.hp-box {
+    margin-right: -16px;
+}
+
+.hp-box-background {
+    width: 100px;
+    background-color: #830e0e;
+}
+
+.hidden {
+    display: none;
+}
+
+@font-face {
+    font-family: "determination";
+    src: url("../res/determination.woff");
+}
