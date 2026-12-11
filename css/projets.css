@@ -1,6 +1,83 @@
-img{
-    width:200px;
+h1 {
+    text-align: center;
+    margin: 30px 0;
 }
 
-h2{
+.catalogue {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 0 40px 20px;
+}
+
+.carte {
+    flex: 0 0 200px;   /* largeur fixe, pas de rétrécissement */
+}
+
+/* Carte = "affiche de film" */
+.carte {
+    position: relative;
+    display: block;
+    aspect-ratio: 2 / 3;          /* format affiche */
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none;
+    color: white;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.carte img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;            /* l'image remplit la carte sans se déformer */
+}
+
+.carte:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+    z-index: 2;
+}
+
+/* Titre en bas de l'affiche */
+.carte-titre {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 30px 12px 12px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+    font-weight: bold;
+}
+
+/* Fenêtre de détails (cachée par défaut) */
+.detail {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.92);
+    color: white;
+    padding: 60px 10%;
+    overflow-y: auto;
+    z-index: 10;
+}
+
+.detail img {
+    max-width: 400px;
+    width: 100%;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+/* Affiche la section ciblée par l'ancre (#codegamejam, etc.) */
+.detail:target {
+    display: block;
+}
+
+.fermer {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 2rem;
+    color: white;
+    text-decoration: none;
 }

@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Mes projets</title>
     <link rel="stylesheet" href="./css/projets.css" media="all">
     <link rel="stylesheet" href="./css/home.css" media="all">
@@ -9,29 +10,57 @@
 </head>
 <body>
 
-    <div class="CodeGameJam">
-        <h1>La Code Game jam</h1>
-        <img class="DieReclick" src="./img/DieReclick.png">
-        <div>
-            CONTEXTE
-            J’ai participé à la Code Game Jam 2026, qui est un évènement de codage qui dure 24h où
-            on développe un jeu vidéo dans un thème donné.
-            Cette année-là, pour la dixième édition, le thème était « Fête des Clics ».
-            Donc, avec mon équipe, nous avons codé un jeu en 3D où l’objectif est de finir 3 niveaux
-            Pour cela il faut esquiver ou faire disparaitre les feux d’artifices avec une souris.
-        </div>
+<h1>Mes projets</h1>
 
-    </div>
+<main class="catalogue">
 
-    <div class="NDI">
-        <img class="Nuit info" src="./img/nuitInfo.png">
-    </div>
+    <!-- Projet 1 -->
+    <a class="carte" href="#codegamejam">
+        <img src="./img/DieReclick.png" alt="Affiche Code Game Jam">
+        <div class="carte-titre">La Code Game Jam</div>
+    </a>
 
-    <div class="Dominion">
-        <img class="Dominion" src="./img/dominion.png">
-    </div>
+    <!-- Projet 2 -->
+    <a class="carte" href="#ndi">
+        <img src="./img/nuitInfo.png" alt="Affiche Nuit de l'Info">
+        <div class="carte-titre">La Nuit de l'Info</div>
+    </a>
 
+    <!-- Projet 3 -->
+    <a class="carte" href="#dominion">
+        <img src="./img/dominion.png" alt="Affiche Dominion">
+        <div class="carte-titre">Dominion</div>
+    </a>
 
+</main>
+
+<!-- Détails de chaque projet -->
+<section class="detail" id="codegamejam">
+    <a class="fermer" href="#">✕</a>
+    <h2>La Code Game Jam</h2>
+    <img src="./img/DieReclick.png" alt="">
+    <p>
+        J’ai participé à la Code Game Jam 2026, un évènement de codage de 24h
+        où l'on développe un jeu vidéo sur un thème donné. Cette année-là, pour
+        la dixième édition, le thème était « Fête des Clics ». Avec mon équipe,
+        nous avons codé un jeu en 3D où l’objectif est de finir 3 niveaux en
+        esquivant ou en faisant disparaître les feux d’artifice avec la souris.
+    </p>
+</section>
+
+<section class="detail" id="ndi">
+    <a class="fermer" href="#">✕</a>
+    <h2>La Nuit de l'Info</h2>
+    <img src="./img/nuitInfo.png" alt="">
+    <p>Description du projet...</p>
+</section>
+
+<section class="detail" id="dominion">
+    <a class="fermer" href="#">✕</a>
+    <h2>Dominion</h2>
+    <img src="./img/dominion.png" alt="">
+    <p>Description du projet...</p>
+</section>
 
 </body>
 </html>
