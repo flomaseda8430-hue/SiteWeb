@@ -11,14 +11,13 @@ h1 {
 }
 
 .carte {
-    flex: 0 0 200px;   /* largeur fixe, pas de rétrécissement */
+    flex: 0 0 200px;
 }
 
-/* Carte = "affiche de film" */
 .carte {
     position: relative;
     display: block;
-    aspect-ratio: 2 / 3;          /* format affiche */
+    aspect-ratio: 2 / 3;
     border-radius: 10px;
     overflow: hidden;
     text-decoration: none;
@@ -29,7 +28,7 @@ h1 {
 .carte img {
     width: 100%;
     height: 100%;
-    object-fit: cover;            /* l'image remplit la carte sans se déformer */
+    object-fit: cover;
 }
 
 .carte:hover {
@@ -38,7 +37,6 @@ h1 {
     z-index: 2;
 }
 
-/* Titre en bas de l'affiche */
 .carte-titre {
     position: absolute;
     bottom: 0;
@@ -49,7 +47,6 @@ h1 {
     font-weight: bold;
 }
 
-/* Fenêtre de détails (cachée par défaut) */
 .detail {
     display: none;
     position: fixed;
@@ -68,7 +65,7 @@ h1 {
     margin: 20px 0;
 }
 
-/* Affiche la section ciblée par l'ancre (#codegamejam, etc.) */
+
 .detail:target {
     display: block;
 }
