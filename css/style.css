@@ -30,16 +30,18 @@ img,
 }
 
 :root {
-    --text-color: #ffffff;
-    --primary-color: #0c283b;
-    --darker-primary-color: color-mix(in oklab, var(--primary-color) 90%, #000000 10%);
-    --lighter-primary-color: color-mix(in oklab, var(--primary-color) 90%, #ffffff 10%);
-    --secondary-color: #1b1125;
-    --darker-secondary-color: color-mix(in oklab, var(--secondary-color) 100%, #000000 10%);
-    --lighter-secondary-color: color-mix(in oklab, var(--secondary-color) 90%, #ffffff 10%);
 
-    /* Viewport sizes: 320px ~ 1300px */
-    --clamp-width-350-850: clamp(20rem, -194.375rem + 980vw, 81.25rem);
+  --ow-bg-dark: #0b1e26;      /* Fond spatial très sombre */
+    --ow-blue-deep: #174e7d;    /* Bleu profond / océan */
+    --ow-purple: #6a4d75;       /* Violet / nébuleuse */
+    --ow-green-moss: #676e4c;   /* Vert mousse / forêt */
+    --ow-orange-warm: #ff7d25;
+
+  /* Variables utilisées par ton CSS */
+  --darker-secondary-color: var(--ow-bg-dark); /* Fond sombre */
+  --text-color: #f4f1ea;                       /* Texte blanc cassé lisible */
+  --darker-primary-color: var(--ow-orange-warm);
+  --lighter-primary-color: #ffa15e;
 }
 
 /* ::selection {
