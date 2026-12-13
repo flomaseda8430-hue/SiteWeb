@@ -3,14 +3,25 @@ h1 {
     margin: 30px 0;
 }
 
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
 .catalogue {
     display: flex;
     gap: 20px;
     overflow-x: auto;
     padding: 0 40px 20px;
+    flex : 1;
 }
 
-.carte {
+body.carte {
     flex: 0 0 200px;
 }
 
