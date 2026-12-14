@@ -31,34 +31,14 @@ img,
 
 :root {
 
-  --ow-bg-dark: #0b1e26;      /* Fond spatial très sombre */
-    --ow-blue-deep: #174e7d;    /* Bleu profond / océan */
-    --ow-purple: #6a4d75;       /* Violet / nébuleuse */
-    --ow-green-moss: #676e4c;   /* Vert mousse / forêt */
+  --ow-bg-dark: #0b1e26;
+    --ow-blue-deep: #174e7d;
+    --ow-purple: #6a4d75;
+    --ow-green-moss: #676e4c;
     --ow-orange-warm: #ff7d25;
 
-  /* Variables utilisées par ton CSS */
-  --darker-secondary-color: var(--ow-bg-dark); /* Fond sombre */
-  --text-color: #f4f1ea;                       /* Texte blanc cassé lisible */
+  --darker-secondary-color: var(--ow-bg-dark);
+  --text-color: #f4f1ea;
   --darker-primary-color: var(--ow-orange-warm);
   --lighter-primary-color: #ffa15e;
 }
-
-/* ::selection {
-    color: var(--text-color);
-    background-color: var(--darker-primary-color);
-}
-
-:focus-visible {
-    padding: 0.2em;
-    background-color: var(--darker-primary-color);
-    border-radius: 5px;
-    outline: var(--lighter-primary-color) solid 2.5px;
-    font-weight: 900;
-
-    transition: none;
-    -o-transition: none;
-    -moz-transition: none;
-    -webkit-transition: none;
-    -ms-transition: none;
-} */
