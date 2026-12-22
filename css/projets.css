@@ -76,8 +76,11 @@ main {
     overflow-y: auto;
     z-index: 10;
 }
+
 .detail p {
-    text-indent: 3em;
+    margin-left: 3em;
+    max-width: 80ch;
+    text-wrap: pretty;
 }
 
 .detail img {
