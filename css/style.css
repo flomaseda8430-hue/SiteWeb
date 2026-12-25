@@ -78,3 +78,12 @@ section {
     margin-inline: auto;
     box-sizing: border-box;
 }
+
+.shortcut{
+    padding: 100px;
+    width: 100%;
+    max-width: 900px;
+    margin-inline: auto;
+    box-sizing: border-box;
+    text-align:center;
+}
