@@ -124,3 +124,24 @@
     .hero-actions, .hero-actions + div { padding-block: 6px; }
     .hero > section { margin-top: 20px; }
 }
+
+/* Le header grandit avec son contenu au lieu de déborder */
+.hero { height: auto; }
+
+@media (min-width: 801px) {
+    .hero { min-height: 100dvh; } /* plein écran conservé sur PC */
+}
+
+.shortcut {
+    padding: clamp(24px, 8vw, 100px) 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.shortcut .btn {
+    display: inline-block;
+    max-width: 100%;
+    box-sizing: border-box;
+}

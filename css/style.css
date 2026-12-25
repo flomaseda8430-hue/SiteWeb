@@ -57,6 +57,11 @@ main {
     gap: 75px;
 }
 
+h1{
+padding : 85px;
+}
+
+
 section {
     background: rgba(11, 30, 38, 0.85);
     border: 1px solid var(--ow-blue-deep);
