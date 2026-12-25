@@ -1,0 +1,126 @@
+/* Adaptation tablettes et mobiles. À charger après les autres feuilles de style. */
+
+/* ---------- Commun : accueil et projets ---------- */
+@media (max-width: 960px) {
+    main { padding-inline: 16px; box-sizing: border-box; width: 100%; }
+    .hero > section { width: calc(100% - 32px); }
+}
+
+.footer { width: 100%; }
+.footer-category { min-width: 0; overflow-wrap: anywhere; }
+.text, .detail { overflow-wrap: break-word; }
+
+@media (max-width: 800px) {
+    /* le fond "fixed" s'affiche mal sur mobile */
+    html { background-attachment: scroll; }
+
+    body { height: auto; min-height: 100dvh; }
+    .hero { height: auto; min-height: 100dvh; }
+    .title { font-size: clamp(2rem, 11vw, 5em); padding: 40px 16px 0; }
+    .subtitle { font-size: clamp(1.6rem, 7vw, 3em); margin-top: 24px; padding-inline: 12px; }
+    .text { margin-inline: 20px; margin-bottom: 24px; text-align: left; text-align-last: auto; }
+    main { gap: 24px; }
+    section { margin-bottom: 24px; }
+    .footer { margin-top: 48px; }
+    .footer-categories { gap: 24px; }
+    .footer-category { flex: none; }
+    .footer-category a { padding-block: 6px; }
+}
+
+/* ---------- Catalogue de projets ---------- */
+@media (max-width: 800px) {
+    h1:not(.title):not(.neon) { font-size: clamp(1.6rem, 8vw, 2em); padding-inline: 16px; }
+    .catalogue {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+        align-content: start;
+        gap: 12px;
+        padding: 0 16px 20px;
+        overflow: visible;
+    }
+    .detail { padding: 70px 20px 40px; }
+    .detail p { margin-left: 0; }
+    .detail ul { padding-left: 1.2em; }
+    .fermer { position: fixed; top: 12px; right: 16px; padding: 4px 12px; background: #000c; border-radius: 8px; }
+}
+@media (hover: none) {
+    .carte:hover { transform: none; }
+}
+
+/* ---------- Snake ---------- */
+#canvas {
+    width: min(500px, 92vw, 60dvh);
+    height: auto;
+    aspect-ratio: 1;
+    touch-action: none;
+}
+@media (max-width: 600px) {
+    .neon { font-size: 2em; margin: 0; }
+    .stats { flex-wrap: wrap; }
+    #gameScreen .stats { gap: 8px 20px; font-size: 1em; }
+    #gameScreen { height: 100dvh; }
+    #gameOver { padding: 24px; }
+}
+
+/* ---------- Linuxtale (undertale.html) ---------- */
+@media (max-width: 900px), (max-height: 700px) {
+    body:has(.dialog-box) {
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 16px;
+        margin: 0;
+        padding: 16px;
+        box-sizing: border-box;
+        min-height: 100dvh;
+        font-size: clamp(1rem, 4.5vw, 1.6rem);
+    }
+    .opponnent { width: min(60vw, 30dvh); margin: 0; }
+    .dialog-box { position: static; width: 100%; height: auto; min-height: 20dvh; box-sizing: border-box; }
+    .dialog-box .text { margin: 12px; }
+    .yes, .no { margin-inline: 12%; cursor: pointer; }
+    body:has(.dialog-box) .stats { position: static; text-align: center; }
+    .level { margin-left: 0; }
+    .hp { margin-left: 12px; }
+    .buttons { position: static; scale: 1; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .buttons img { margin: 0; width: min(42vw, 180px); height: auto; }
+}
+
+/* ---------- Questionnaire (quizz.html) ---------- */
+@media (max-width: 800px) {
+    body:has(.quiz-container) { flex-direction: column; width: 100%; margin: 0; }
+    body:has(.quiz-container)::before { background-position: center; }
+    .logo { margin: 12px; }
+    .logo img { width: 56px; }
+    .titre-quizz { display: block; padding: 24px 80px 0 16px; font-size: 1.6em; text-align: left; }
+    fieldset, .deplace { padding-inline: 16px; min-width: 0; }
+    input[type="search"], input[type="text"], input[type="number"], select, .submit {
+        width: 100%;
+        max-width: 100%;
+        font-size: 16px; /* évite le zoom automatique sur iOS */
+    }
+    .form table tr td input[type="text"], #jsonForm input[type="text"] { width: 100%; }
+    #jsonForm table, #jsonForm tbody, #jsonForm tr, #jsonForm td { display: block; }
+    .website-preview { width: 100%; }
+}
+
+/* ---------- Newsletter ---------- */
+@media (max-width: 600px) {
+    body:has(#email-input) { height: auto; min-height: 100dvh; margin: 0; padding-inline: 16px; box-sizing: border-box; }
+    body:has(#email-input) .title { margin-top: 32px; font-size: 2rem; padding: 0; }
+    body:has(#email-input) .subtitle { font-size: 1.1rem; }
+    .email-field { margin-top: 140px; }
+    .email-field .container { width: 100%; max-width: 320px; }
+    #email-input { width: 100%; box-sizing: border-box; font-size: 16px; }
+    #bird { left: calc(50% - 30px); }
+}
+
+/* La fiche projet héritait du margin-bottom des <section> et ne couvrait pas tout l'écran */
+.detail { margin: 0; }
+
+@media (max-width: 800px) {
+    .hero { min-height: 0; }
+    .hero > h3, .hero > div { text-align: center; }
+    .hero-actions, .hero-actions + div { padding-block: 6px; }
+    .hero > section { margin-top: 20px; }
+}
