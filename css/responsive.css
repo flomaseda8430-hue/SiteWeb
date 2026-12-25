@@ -145,3 +145,19 @@
     max-width: 100%;
     box-sizing: border-box;
 }
+
+/*Responsive bird*/
+body:has(#gameScreen) { margin: 0; height: 100dvh; }
+#gameScreen { height: 100dvh; }
+#gameScreen .game-header { margin-bottom: 12px; }
+#gameScreen .neon { margin: 8px 0; }
+#gameScreen .stats { align-items: center; margin-top: 0; }
+#gameScreen .stats .btn { margin: 0 !important; width: auto; padding: 8px 16px; }
+#canvas {
+    box-sizing: border-box;
+    flex-shrink: 0;
+    width: min(500px, 92vw, calc(100dvh - 170px));
+}
+@media (max-width: 600px) {
+    #canvas { width: min(500px, 92vw, calc(100dvh - 230px)); }
+}
